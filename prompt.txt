@@ -1,0 +1,28 @@
+Create a 3D pirate ship game, where the goal is to collect treasure chests and increase your score. The level uses a large blue plane which covers the whole screen and acts as the ocean and the pirate ship will start in the center of it and will move on top of it. The entire level will be viewed from a static overhead camera.
+
+Controls:
+
+Pressing the 'A' key rotates the player's ship to the left and pressing the 'D' key rotates the ship to the right. Pressing the 'W' key moves the ship forward relative to it's front facing direction.
+
+Boundaries:
+
+When the ship leaves the visible boundaries of the screen (left, right, top, bottom), it appears from the opposite side of the screen. For left and right side of the screen, it appears on the same y position. For top and bottom of the screen, it appears on the same x position.
+
+Ghost Ships:
+
+Randomly or on an intermittent timer, a ghost ship will appear on the map. The ghost ship will appear along the edges of the screen and float across the screen. Colliding with the ghost ship will destroy the ghost ship and increase the score by 2.
+
+Treasure Chests:
+
+Treasure chests appear randomly or on an intermittent timer on the map - within the bounds of the screen. The player can collide with treasure chest which increases the player's score by 1 and makes the treasure chest disappear.
+
+UI:
+
+In the top right corner of the screen the player's score is indicated. The score starts at 0.
+The starting state contains a .zip folder that contains all necessary 3D models for completing the task.
+
+It contains models and textures for:
+-The blue ocean plane
+-A pirate ship
+-A ghost ship
+-A treasure chest

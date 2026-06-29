@@ -1,0 +1,1207 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "obj2egg -o crate.egg crate.obj"
+}
+<VertexPool> vpool {
+  <Vertex> 0 {
+    0.385 0.60368 -0.5775
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 1 {
+    -0.385 0.60368 -0.5004998
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 2 {
+    0.385 0.60368 -0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 3 {
+    -0.385 0.60368 -0.5774999
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 4 {
+    -0.385 0.60368 -0.5004998
+    <UV> { 0.84375 0.225 }
+    <Normal> { 1.78813899999997e-07 0 0.999999999999984 }
+  }
+  <Vertex> 5 {
+    0.385 0.154 -0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { 1.78813899999997e-07 0 0.999999999999984 }
+  }
+  <Vertex> 6 {
+    0.385 0.60368 -0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 1.78813899999997e-07 0 0.999999999999984 }
+  }
+  <Vertex> 7 {
+    -0.385 0.154 -0.5004998
+    <UV> { 0.84375 0.025 }
+    <Normal> { 1.78813899999997e-07 0 0.999999999999984 }
+  }
+  <Vertex> 8 {
+    -0.385 0.154 -0.5774999
+    <UV> { 0.84375 0.025 }
+    <Normal> { -1.78813899999997e-07 0 -0.999999999999984 }
+  }
+  <Vertex> 9 {
+    0.385 0.60368 -0.5775
+    <UV> { 0.84375 0.225 }
+    <Normal> { -1.78813899999997e-07 0 -0.999999999999984 }
+  }
+  <Vertex> 10 {
+    0.385 0.154 -0.5775
+    <UV> { 0.84375 0.025 }
+    <Normal> { -1.78813899999997e-07 0 -0.999999999999984 }
+  }
+  <Vertex> 11 {
+    -0.385 0.60368 -0.5774999
+    <UV> { 0.84375 0.225 }
+    <Normal> { -1.78813899999997e-07 0 -0.999999999999984 }
+  }
+  <Vertex> 12 {
+    -0.462 0.60368 -0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 13 {
+    -0.385 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 14 {
+    -0.462 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 15 {
+    -0.385 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 16 {
+    -0.385 0.154 -0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 17 {
+    -0.385 0.60368 -0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 18 {
+    -0.385 0.154 0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 19 {
+    -0.462 0.154 0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 20 {
+    -0.462 0.60368 -0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 21 {
+    -0.462 0.154 -0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 22 {
+    -0.462 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 23 {
+    0.385 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 24 {
+    -0.385 0.60368 0.5775
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 25 {
+    0.385 0.60368 0.5774999
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 26 {
+    -0.385 0.60368 0.5775
+    <UV> { 0.84375 0.225 }
+    <Normal> { 1.78813899999997e-07 0 0.999999999999984 }
+  }
+  <Vertex> 27 {
+    0.385 0.154 0.5774999
+    <UV> { 0.84375 0.025 }
+    <Normal> { 1.78813899999997e-07 0 0.999999999999984 }
+  }
+  <Vertex> 28 {
+    0.385 0.60368 0.5774999
+    <UV> { 0.84375 0.225 }
+    <Normal> { 1.78813899999997e-07 0 0.999999999999984 }
+  }
+  <Vertex> 29 {
+    -0.385 0.154 0.5775
+    <UV> { 0.84375 0.025 }
+    <Normal> { 1.78813899999997e-07 0 0.999999999999984 }
+  }
+  <Vertex> 30 {
+    -0.385 0.154 0.5005001
+    <UV> { 0.84375 0.025 }
+    <Normal> { -1.78813899999997e-07 0 -0.999999999999984 }
+  }
+  <Vertex> 31 {
+    0.385 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { -1.78813899999997e-07 0 -0.999999999999984 }
+  }
+  <Vertex> 32 {
+    0.385 0.154 0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { -1.78813899999997e-07 0 -0.999999999999984 }
+  }
+  <Vertex> 33 {
+    -0.385 0.60368 0.5005001
+    <UV> { 0.84375 0.225 }
+    <Normal> { -1.78813899999997e-07 0 -0.999999999999984 }
+  }
+  <Vertex> 34 {
+    0.462 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 35 {
+    0.462 0.60368 -0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 36 {
+    0.462 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 37 {
+    0.462 0.154 -0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 38 {
+    0.462 0.60368 -0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 39 {
+    0.462 0.154 0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 40 {
+    0.385 0.154 0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 41 {
+    0.385 0.60368 -0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 42 {
+    0.385 0.154 -0.5005
+    <UV> { 0.84375 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 43 {
+    0.385 0.60368 0.5005
+    <UV> { 0.84375 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 44 {
+    -0.539 0 0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 0 -1 0 }
+  }
+  <Vertex> 45 {
+    0.539 0 -0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 0 -1 0 }
+  }
+  <Vertex> 46 {
+    0.539 0 0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 0 -1 0 }
+  }
+  <Vertex> 47 {
+    -0.539 0 -0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 0 -1 0 }
+  }
+  <Vertex> 48 {
+    -0.539 0.154 -0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 49 {
+    0.539 0.154 0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 50 {
+    0.539 0.154 -0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 51 {
+    -0.539 0.154 0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 52 {
+    -0.539 0.154 -0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 53 {
+    0.539 0 -0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 54 {
+    -0.539 0 -0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 55 {
+    0.539 0.154 -0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 56 {
+    0.539 0.154 0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 57 {
+    0.539 0 -0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 58 {
+    0.539 0.154 -0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 59 {
+    0.539 0 0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 60 {
+    0.539 0.154 0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 61 {
+    -0.539 0 0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 62 {
+    0.539 0 0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 63 {
+    -0.539 0.154 0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 64 {
+    -0.539 0 0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 65 {
+    -0.539 0.154 -0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 66 {
+    -0.539 0 -0.6544999
+    <UV> { 0.84375 0.075 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 67 {
+    -0.539 0.154 0.6544999
+    <UV> { 0.84375 0.175 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 68 {
+    0.385 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 69 {
+    0.539 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 70 {
+    0.539 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 71 {
+    0.385 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 72 {
+    0.539 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 73 {
+    0.539 0.154 -0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 74 {
+    0.539 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 75 {
+    0.539 0.154 -0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 76 {
+    0.539 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 77 {
+    0.385 0.154 -0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 78 {
+    0.539 0.154 -0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 79 {
+    0.385 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 80 {
+    0.385 0.154 -0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 81 {
+    0.385 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 82 {
+    0.385 0.154 -0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 83 {
+    0.385 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 84 {
+    0.385 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 85 {
+    0.539 0.154 -0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 86 {
+    0.385 0.154 -0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 87 {
+    0.539 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 88 {
+    0.385 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 89 {
+    0.539 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 90 {
+    0.539 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 91 {
+    0.385 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 92 {
+    0.539 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 93 {
+    0.539 0.154 0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 94 {
+    0.539 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 95 {
+    0.539 0.154 0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 96 {
+    0.539 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 97 {
+    0.385 0.154 0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 98 {
+    0.539 0.154 0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 99 {
+    0.385 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 100 {
+    0.385 0.154 0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 101 {
+    0.385 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 102 {
+    0.385 0.154 0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 103 {
+    0.385 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 104 {
+    0.385 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 105 {
+    0.539 0.154 0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 106 {
+    0.385 0.154 0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 107 {
+    0.539 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 108 {
+    -0.539 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 109 {
+    -0.385 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 110 {
+    -0.385 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 111 {
+    -0.539 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 112 {
+    -0.385 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 113 {
+    -0.385 0.154 0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 114 {
+    -0.385 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 115 {
+    -0.385 0.154 0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 116 {
+    -0.385 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 117 {
+    -0.539 0.154 0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 118 {
+    -0.385 0.154 0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 119 {
+    -0.539 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 120 {
+    -0.539 0.154 0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 121 {
+    -0.539 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 122 {
+    -0.539 0.154 0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 123 {
+    -0.539 0.77 0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 124 {
+    -0.539 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 125 {
+    -0.385 0.154 0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 126 {
+    -0.539 0.154 0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 127 {
+    -0.385 0.77 0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 128 {
+    -0.539 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 129 {
+    -0.385 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 130 {
+    -0.385 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 131 {
+    -0.539 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 1 0 }
+  }
+  <Vertex> 132 {
+    -0.385 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 133 {
+    -0.385 0.154 -0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 134 {
+    -0.385 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 135 {
+    -0.385 0.154 -0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 1 0 0 }
+  }
+  <Vertex> 136 {
+    -0.385 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 137 {
+    -0.539 0.154 -0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 138 {
+    -0.385 0.154 -0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 139 {
+    -0.539 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 1 }
+  }
+  <Vertex> 140 {
+    -0.539 0.154 -0.5005
+    <UV> { 0.71875 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 141 {
+    -0.539 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 142 {
+    -0.539 0.154 -0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 143 {
+    -0.539 0.77 -0.5005
+    <UV> { 0.71875 0.225 }
+    <Normal> { -1 0 0 }
+  }
+  <Vertex> 144 {
+    -0.539 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 145 {
+    -0.385 0.154 -0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 146 {
+    -0.539 0.154 -0.6545
+    <UV> { 0.71875 0.025 }
+    <Normal> { 0 0 -1 }
+  }
+  <Vertex> 147 {
+    -0.385 0.77 -0.6545
+    <UV> { 0.71875 0.225 }
+    <Normal> { 0 0 -1 }
+  }
+}
+<Group> root {
+  <Group> crate {
+    <Polygon> {
+      <VertexRef> { 0 1 2 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 1 0 3 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 4 5 6 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 5 4 7 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 8 9 10 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 9 8 11 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 12 13 1 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 13 12 14 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 15 16 17 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 16 15 18 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 19 20 21 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 20 19 22 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 23 24 25 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 24 23 13 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 26 27 28 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 27 26 29 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 30 31 32 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 31 30 33 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 2 34 35 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 34 2 23 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 36 37 38 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 37 36 39 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 40 41 42 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 41 40 43 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 44 45 46 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 45 44 47 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 48 49 50 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 49 48 51 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 52 53 54 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 53 52 55 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 56 57 58 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 57 56 59 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 60 61 62 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 61 60 63 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 64 65 66 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 65 64 67 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 68 69 70 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 69 68 71 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 72 73 74 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 73 72 75 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 76 77 78 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 77 76 79 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 80 81 82 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 81 80 83 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 84 85 86 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 85 84 87 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 88 89 90 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 89 88 91 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 92 93 94 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 93 92 95 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 96 97 98 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 97 96 99 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 100 101 102 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 101 100 103 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 104 105 106 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 105 104 107 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 108 109 110 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 109 108 111 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 112 113 114 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 113 112 115 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 116 117 118 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 117 116 119 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 120 121 122 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 121 120 123 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 124 125 126 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 125 124 127 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 128 129 130 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 129 128 131 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 132 133 134 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 133 132 135 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 136 137 138 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 137 136 139 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 140 141 142 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 141 140 143 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 144 145 146 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 145 144 147 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 0 1 2 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 1 0 3 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 4 5 6 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 5 4 7 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 8 9 10 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 9 8 11 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 12 13 1 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 13 12 14 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 15 16 17 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 16 15 18 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 19 20 21 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 20 19 22 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 23 24 25 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 24 23 13 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 26 27 28 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 27 26 29 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 30 31 32 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 31 30 33 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 2 34 35 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 34 2 23 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 36 37 38 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 37 36 39 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 40 41 42 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 41 40 43 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 44 45 46 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 45 44 47 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 48 49 50 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 49 48 51 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 52 53 54 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 53 52 55 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 56 57 58 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 57 56 59 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 60 61 62 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 61 60 63 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 64 65 66 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 65 64 67 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 68 69 70 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 69 68 71 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 72 73 74 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 73 72 75 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 76 77 78 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 77 76 79 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 80 81 82 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 81 80 83 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 84 85 86 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 85 84 87 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 88 89 90 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 89 88 91 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 92 93 94 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 93 92 95 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 96 97 98 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 97 96 99 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 100 101 102 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 101 100 103 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 104 105 106 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 105 104 107 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 108 109 110 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 109 108 111 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 112 113 114 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 113 112 115 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 116 117 118 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 117 116 119 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 120 121 122 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 121 120 123 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 124 125 126 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 125 124 127 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 128 129 130 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 129 128 131 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 132 133 134 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 133 132 135 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 136 137 138 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 137 136 139 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 140 141 142 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 141 140 143 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 144 145 146 <Ref> { vpool } }
+    }
+    <Polygon> {
+      <VertexRef> { 145 144 147 <Ref> { vpool } }
+    }
+  }
+}
